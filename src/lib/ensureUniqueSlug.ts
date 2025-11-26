@@ -1,9 +1,9 @@
-import type { Payload } from 'payload'
+import type { CollectionSlug, Payload } from 'payload'
 import { slugify } from './slugify'
 
 export async function ensureUniqueSlug(
   payload: Payload,
-  collection: string,
+  collection: CollectionSlug,
   titleOrSlug: string
 ): Promise<string> {
   const baseSlug = slugify(titleOrSlug)
