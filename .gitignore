@@ -1,0 +1,13 @@
+node_modules
+.next
+.mongo-data
+.env
+.DS_Store
+coverage
+*.log
+npm-debug.log*
+dist
+build
+*.local
+*.swp
+*.tmp
